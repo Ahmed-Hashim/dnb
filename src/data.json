@@ -1,0 +1,175 @@
+{
+    "hero": {
+        "title": "Integrated Hospitality & Facility Management Solutions",
+        "subtitle": "Engineering, operations, and strategic advisory for high-performing hospitality assets",
+        "ctaPrimary": "Request Consultation",
+        "ctaSecondary": "View Services",
+        "backgroundImage": "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+        "overlayText": [
+            "40+ Years Experience",
+            "70+ Hotels & Resorts"
+        ]
+    },
+    "about": {
+        "sectionTitle": "Who We Are",
+        "description": "DNB Hospitality & Facility Management is a premier provider of integrated solutions for the hospitality sector. We combine decades of operational expertise with strategic foresight to optimize asset performance and guest experiences.",
+        "bullets": [
+            "Integrated Facility Management",
+            "Hospitality-Focused Consultancy",
+            "Cost Optimization & Asset Performance",
+            "Regional & International Experience"
+        ]
+    },
+    "vision": {
+        "items": [
+            {
+                "title": "Vision",
+                "icon": "vision-icon",
+                "text": "To be the leading partner in hospitality excellence, setting new standards in facility management and operational strategy."
+            },
+            {
+                "title": "Mission",
+                "icon": "mission-icon",
+                "text": "Delivering sustainable value through innovative engineering, expert management, and a commitment to quality."
+            },
+            {
+                "title": "Core Values",
+                "icon": "values-icon",
+                "list": [
+                    "People",
+                    "Service Excellence",
+                    "Making a Difference"
+                ]
+            }
+        ]
+    },
+    "leadership": {
+        "sectionTitle": "Leadership & Board Expertise",
+        "cards": [
+            {
+                "name": "Waleed Sweida",
+                "title": "Chairman",
+                "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                "summary": "A visionary leader with extensive experience in driving growth and operational excellence across the hospitality sector.",
+                "highlight": "40+ Years of Industry Leadership"
+            },
+            {
+                "name": "Mohamed Farrag",
+                "title": "CEO",
+                "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                "summary": "Expert in strategic planning and facility management, dedicated to delivering high-performance results for clients.",
+                "highlight": "Proven Track Record in Multi-National Operations"
+            }
+        ],
+        "stats": [
+            "40+ Years Industry Leadership",
+            "70+ Hotels Delivered",
+            "Multi-Country Operations"
+        ]
+    },
+    "services": {
+        "sectionTitle": "Our Services",
+        "items": [
+            {
+                "title": "Engineering & Facility Services",
+                "description": "Comprehensive engineering solutions ensuring safety, efficiency, and reliability.",
+                "bullets": [
+                    "Engineering Design (HVAC, MEP, Fire & Safety)",
+                    "Hard Services",
+                    "Soft Services",
+                    "Site Supervision"
+                ]
+            },
+            {
+                "title": "Performance & Sustainability",
+                "description": "Driving operational efficiency and environmental responsibility.",
+                "bullets": [
+                    "Energy Benchmarking",
+                    "Utilities & Carbon Evaluation",
+                    "Engineering Performance Audits",
+                    "Cost & Efficiency Optimization"
+                ]
+            },
+            {
+                "title": "Strategic & Consulting Services",
+                "description": "Expert advisory for navigating the complex hospitality landscape.",
+                "bullets": [
+                    "Project Management",
+                    "Consulting & Advisory",
+                    "Hotel Acquisition",
+                    "Preliminary Pre-Opening"
+                ]
+            }
+        ]
+    },
+    "projects": {
+        "sectionTitle": "Selected Projects & Clients",
+        "items": [
+            {
+                "name": "Luxury Resort & Spa",
+                "location": "Sharm El Sheikh",
+                "type": "New Opening",
+                "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+            },
+            {
+                "name": "Urban Business Hotel",
+                "location": "Cairo",
+                "type": "Renovation",
+                "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+            },
+            {
+                "name": "Boutique Heritage Hotel",
+                "location": "Aswan",
+                "type": "Pre-Opening",
+                "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+            }
+        ]
+    },
+    "whyDnb": {
+        "sectionTitle": "Why Choose DNB?",
+        "bullets": [
+            "Hospitality-first FM approach",
+            "ROI-driven decision making",
+            "Deep operational hotel knowledge",
+            "Sustainability & compliance focus"
+        ],
+        "visualText": "Excellence in every detail."
+    },
+    "cta": {
+        "headline": "Let’s Optimize Your Hospitality Asset",
+        "subtext": "Contact us today to discuss how we can elevate your operations."
+    },
+    "footer": {
+        "columns": [
+            {
+                "title": "DNB Hospitality",
+                "content": ["Integrated Facility Management Solutions"]
+            },
+            {
+                "title": "Locations",
+                "content": [
+                    "Egypt – Cairo",
+                    "Saudi Arabia – Riyadh",
+                    "UAE – Sharjah",
+                    "Italy – Modena"
+                ]
+            },
+            {
+                "title": "Contact",
+                "content": [
+                    "+20 123 456 7890",
+                    "info@dnb-hospitality.com"
+                ]
+            },
+            {
+                "title": "Social",
+                "links": [
+                    { "label": "LinkedIn", "url": "#" },
+                    { "label": "Facebook", "url": "#" }
+                ]
+            }
+        ],
+        "copyright": "© 2024 DNB Hospitality & Facility Management. All rights reserved.",
+        "links": ["Privacy Policy", "Terms"]
+    }
+}
